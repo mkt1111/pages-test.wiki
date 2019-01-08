@@ -1,0 +1,1 @@
+My footer is better than yours
